@@ -1,0 +1,474 @@
+{
+ "C": [
+  {
+   "id": "colorful-coats",
+   "name": "Colorful Coats",
+   "p": "p-colorful",
+   "line": "Portraits lit in saturated color.",
+   "note": "Metallic fine art paper is one presentation option that suits the saturated color of this series.",
+   "intro": "In Colorful Coats, light becomes pigment. Each horse is lit in saturated color until the coat reads less as hair and more as a painted surface, glowing against black.",
+   "cover": "lilac-fizz-1",
+   "works": [
+    {
+     "t": "Lilac Fizz 1",
+     "img": "images/colorful-coats/lilac-fizz-1.jpg",
+     "w": 1650,
+     "h": 2200,
+     "alt": "A horse with head thrown back and mane flying, lit in lilac and blue against black"
+    },
+    {
+     "t": "Orange Pop 2",
+     "img": "images/colorful-coats/orange-pop-2.jpg",
+     "w": 2000,
+     "h": 2000,
+     "alt": "A horse with a braided mane curves head and neck downward, lit in orange and teal against black"
+    },
+    {
+     "t": "Tequila Sunrise",
+     "img": "images/colorful-coats/tequila-sunrise.jpg",
+     "w": 2200,
+     "h": 1650,
+     "ex": "Women Behind the Lens VI, YJ Contemporary Fine Art, March 2026",
+     "alt": "A horse's mane flares upward in strands of red, pink and orange against black"
+    },
+    {
+     "t": "Lemon Tart 5",
+     "img": "images/colorful-coats/lemon-tart-5.jpg",
+     "w": 1466,
+     "h": 2200,
+     "alt": "A speckled horse with button braids bows head, lit yellow and violet against black"
+    },
+    {
+     "t": "Ghost Pepper I",
+     "img": "images/colorful-coats/ghost-pepper-i.jpg",
+     "w": 1200,
+     "h": 1500,
+     "alt": "A white horse stretches head and neck forward, a long mane falling in streaks of orange, red and magenta against black"
+    },
+    {
+     "t": "Candy Floss",
+     "img": "images/colorful-coats/candy-floss.jpg",
+     "w": 2200,
+     "h": 1466,
+     "ex": "Women Behind the Lens VI, YJ Contemporary Fine Art, March 2026",
+     "alt": "Close view of a pale horse's muzzle, mane and raised foreleg, lit pink and turquoise against deep blue-black"
+    },
+    {
+     "t": "Peas and Carrots I",
+     "img": "images/mixed-veg/peas-and-carrots-i.jpg",
+     "w": 1440,
+     "h": 1800,
+     "sub": "Mixed Veg",
+     "alt": "A bay horse's neck and shoulder lit magenta, red and green against a green ground"
+    },
+    {
+     "t": "Radicchio",
+     "img": "images/mixed-veg/radicchio.jpg",
+     "w": 1440,
+     "h": 1800,
+     "sub": "Mixed Veg",
+     "alt": "A dark, crimped mane and shoulder lit violet and blue against crimson"
+    },
+    {
+     "t": "Rainbow Carrot I",
+     "img": "images/mixed-veg/rainbow-carrot-i.jpg",
+     "w": 1440,
+     "h": 1800,
+     "sub": "Mixed Veg",
+     "alt": "A bay horse's neck and shoulder lit orange and magenta against turquoise"
+    },
+    {
+     "t": "Wasabi",
+     "img": "images/mixed-veg/wasabi.jpg",
+     "w": 1440,
+     "h": 1800,
+     "sub": "Mixed Veg",
+     "alt": "A gray horse's crimped mane and shoulder lit green against deep teal"
+    },
+    {
+     "t": "Cotton Candy II",
+     "img": "images/mixed-veg/cotton-candy-ii.jpg",
+     "w": 1440,
+     "h": 1800,
+     "sub": "Mixed Veg",
+     "alt": "A pale horse's long mane and shoulder lit pink and blue against bright blue"
+    },
+    {
+     "t": "Eggplant",
+     "img": "images/mixed-veg/eggplant.jpg",
+     "w": 1440,
+     "h": 1800,
+     "sub": "Mixed Veg",
+     "alt": "A dark, wavy mane lit purple with yellow edges against violet"
+    },
+    {
+     "t": "Jelly Bean I",
+     "img": "images/mixed-veg/jelly-bean-i.jpg",
+     "w": 1440,
+     "h": 1800,
+     "sub": "Mixed Veg",
+     "alt": "A speckled gray coat and mane lit lime green and pink against deep red"
+    },
+    {
+     "t": "Macaron I",
+     "img": "images/mixed-veg/macaron-i.jpg",
+     "w": 1440,
+     "h": 1800,
+     "sub": "Mixed Veg",
+     "alt": "A dark horse's crimped mane and shoulder lit magenta and teal against pink"
+    },
+    {
+     "t": "Mixed Berries II",
+     "img": "images/mixed-veg/mixed-berries-ii.jpg",
+     "w": 1440,
+     "h": 1800,
+     "sub": "Mixed Veg",
+     "alt": "A dark, crimped mane and shoulder lit red and blue against red"
+    },
+    {
+     "t": "Papaya",
+     "img": "images/mixed-veg/papaya.jpg",
+     "w": 1440,
+     "h": 1800,
+     "sub": "Mixed Veg",
+     "alt": "A pale horse's wavy mane and shoulder lit orange and pink against black"
+    }
+   ],
+   "subs": {
+    "Mixed Veg": "Mixed Veg is a sub-series within Colorful Coats. Each work crops close to the mane, neck and shoulder and sets the horse against a ground of its own color, named for the food its palette recalls. The works are made to hang together, in pairs or as a full wall."
+   }
+  },
+  {
+   "id": "lofty-looks",
+   "name": "Lofty Looks",
+   "p": "p-lofty",
+   "line": "The horse seen from above, as shape and gesture.",
+   "intro": "Lofty Looks turns the horse into a mark on the page. Seen from directly above, the familiar profile disappears and what remains is shape, line and gesture, close to calligraphy.",
+   "cover": "two-as-one",
+   "works": [
+    {
+     "t": "Calligraphy",
+     "img": "images/lofty-looks/calligraphy.jpg",
+     "w": 2200,
+     "h": 1466,
+     "ex": "Women Behind the Lens VI, YJ Contemporary Fine Art, March 2026",
+     "alt": "Seen from above, three curled forms of a horse with a spotted coat read like letters written across black"
+    },
+    {
+     "t": "Glyph",
+     "img": "images/lofty-looks/glyph.jpg",
+     "w": 1100,
+     "h": 2200,
+     "alt": "Seen from above, black-and-white spotted horse forms stack into one tall, winding shape against black"
+    },
+    {
+     "t": "Stars and Strides",
+     "img": "images/lofty-looks/stars-and-strides.jpg",
+     "w": 1800,
+     "h": 1800,
+     "ex": "Women Behind the Lens VI, YJ Contemporary Fine Art, March 2026",
+     "alt": "Seen from above, two curved chestnut-and-white horse forms meet face to face against black"
+    },
+    {
+     "t": "Yin Y Yang",
+     "img": "images/lofty-looks/yin-y-yang.jpg",
+     "w": 2200,
+     "h": 1760,
+     "alt": "Seen from above, two curved horse forms lit red and teal meet face to face against black"
+    },
+    {
+     "t": "Two as One",
+     "img": "images/lofty-looks/two-as-one.jpg",
+     "w": 1800,
+     "h": 1800,
+     "alt": "Seen from above, a black-and-white pinto horse curves into an S, two heads meeting at the center, against black"
+    },
+    {
+     "t": "Chromatic Weave",
+     "img": "images/lofty-looks/chromatic-weave.jpg",
+     "w": 1100,
+     "h": 2200,
+     "alt": "Seen from behind the ears, a long fishtail-braided mane runs down a horse's neck, lit green against black"
+    }
+   ]
+  },
+  {
+   "id": "painterly-patterns",
+   "name": "Painterly Patterns",
+   "p": "p-painterly",
+   "line": "Coat markings studied as abstraction.",
+   "intro": "Painterly Patterns isolates the markings of spotted and patterned coats. Cropped close, against pure white or pure black, each coat becomes an abstract composition that no painter designed.",
+   "cover": "spot",
+   "works": [
+    {
+     "t": "Spot",
+     "img": "images/painterly-patterns/spot.jpg",
+     "w": 1350,
+     "h": 1080,
+     "light": 1,
+     "alt": "A white horse with chestnut spots and button braids bows head toward a raised foreleg, against white"
+    },
+    {
+     "t": "Tailspin",
+     "img": "images/painterly-patterns/tailspin.jpg",
+     "w": 1760,
+     "h": 2200,
+     "alt": "A chestnut-and-white tail fans out in strands of white, black and copper against black"
+    },
+    {
+     "t": "Horsescape",
+     "img": "images/painterly-patterns/horsescape.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "Close view of a chestnut-and-white coat, where shoulder and bent foreleg form an abstract landscape on white"
+    },
+    {
+     "t": "Rebel Rabbit",
+     "img": "images/painterly-patterns/rebel-rabbit.jpg",
+     "w": 1350,
+     "h": 1080,
+     "alt": "A dark horse with white markings bows head toward a raised, white-marked foreleg, against black"
+    },
+    {
+     "t": "Confetti",
+     "img": "images/painterly-patterns/confetti.jpg",
+     "w": 1800,
+     "h": 1350,
+     "light": 1,
+     "alt": "Close view of a white coat densely marked with black spots, body and legs cropped against white"
+    }
+   ]
+  },
+  {
+   "id": "suspended-stripes",
+   "name": "Suspended Stripes",
+   "room": "ss-triptych",
+   "p": "p-stripes",
+   "line": "Zebras against pure white, made to hang in sequence.",
+   "intro": "Suspended Stripes sets the zebra against pure white, in motion and in stillness, where stripe and gesture become a single graphic line. Movement, pattern and form. The works are made to hang together as coordinated multi-panel installations, so the motion reads across the wall like a sequence.",
+   "install": 1,
+   "cover": "suspended-stripes-ii",
+   "works": [
+    {
+     "t": "Suspended Stripes I",
+     "img": "images/suspended-stripes/suspended-stripes-i.jpg",
+     "w": 2200,
+     "h": 2200,
+     "light": 1,
+     "alt": "A zebra curls head and neck down toward a raised, folded foreleg, black and white stripes against pure white"
+    },
+    {
+     "t": "Suspended Stripes II",
+     "img": "images/suspended-stripes/suspended-stripes-ii.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra in mid-leap, forelegs stretched forward and hind legs tucked, against pure white"
+    },
+    {
+     "t": "Suspended Stripes III",
+     "img": "images/suspended-stripes/suspended-stripes-iii.jpg",
+     "w": 2200,
+     "h": 1466,
+     "light": 1,
+     "alt": "Profile of a zebra's head and long striped neck reaching forward, against pure white"
+    }
+   ]
+  }
+ ],
+ "MORE": [
+  {
+   "id": "elegant-equines",
+   "name": "Elegant Equines",
+   "p": "p-elegant",
+   "line": "Classical portraits.",
+   "intro": "Classical portraits of the horse, quiet and formal.",
+   "works": [
+    {
+     "t": "Continuum",
+     "img": "images/elegant-equines/continuum.jpg",
+     "w": 2000,
+     "h": 1600,
+     "ex": "Women Behind the Lens VI, YJ Contemporary Fine Art, March 2026",
+     "alt": "A speckled gray horse with button braids curves neck and head downward, against black"
+    },
+    {
+     "t": "Creme Puff I",
+     "img": "images/elegant-equines/creme-puff-i.jpg",
+     "w": 2000,
+     "h": 2000,
+     "alt": "A cream-colored horse with a pale mane curls head down toward a raised foreleg, against black"
+    }
+   ]
+  },
+  {
+   "id": "botanical-beasts",
+   "name": "Botanical Beasts",
+   "p": "p-botanical",
+   "line": "Horses and flowers, shadow on coat.",
+   "intro": "Botanical Beasts brings the horse and the garden together. Flowers, and the shadows they cast across the coat, lay a second image over the first.",
+   "cover": "pink-velvet",
+   "works": [
+    {
+     "t": "Pink Velvet",
+     "img": "images/botanical-beasts/pink-velvet.jpg",
+     "w": 1760,
+     "h": 2200,
+     "alt": "A white horse with forelock falling over one eye, a stem of pink lilies and green buds across the face, against black"
+    },
+    {
+     "t": "Rose Scent",
+     "img": "images/botanical-beasts/rose-scent.jpg",
+     "w": 1760,
+     "h": 2200,
+     "alt": "A speckled gray muzzle lowered to two red roses against black"
+    },
+    {
+     "t": "Wild Orchid",
+     "img": "images/botanical-beasts/wild-orchid.jpg",
+     "w": 1760,
+     "h": 2200,
+     "alt": "A dark, white-flecked muzzle beside a trailing spray of white orchids against black"
+    },
+    {
+     "t": "Lily Grace",
+     "img": "images/botanical-beasts/lily-grace.jpg",
+     "w": 1759,
+     "h": 2200,
+     "alt": "A white horse's muzzle above a stem of pink lilies, with soft shadows across the coat"
+    }
+   ]
+  }
+ ],
+ "ROOMS": [
+  {
+   "f": "cc-gallery-wall",
+   "c": "Colorful Coats, gallery wall",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "f": "dining-room",
+   "c": "Dining room",
+   "w": 1600,
+   "h": 1001
+  },
+  {
+   "f": "music-room",
+   "c": "Music room",
+   "w": 1307,
+   "h": 1600
+  },
+  {
+   "f": "pp-kitchen",
+   "c": "Painterly Patterns, kitchen",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "f": "pp-patio",
+   "c": "Painterly Patterns, covered patio",
+   "w": 1350,
+   "h": 1080
+  },
+  {
+   "f": "ss-triptych",
+   "c": "Suspended Stripes, vertical triptych",
+   "w": 750,
+   "h": 825
+  },
+  {
+   "f": "conference-room",
+   "c": "Conference room",
+   "w": 1600,
+   "h": 1197
+  },
+  {
+   "f": "living-room-diptych",
+   "c": "Living room, diptych",
+   "w": 1600,
+   "h": 1216
+  },
+  {
+   "f": "entry-wall",
+   "c": "Entry wall",
+   "w": 1600,
+   "h": 1001
+  },
+  {
+   "f": "entry-hall-pair",
+   "c": "Entry hall, vertical pair",
+   "w": 1277,
+   "h": 1600
+  },
+  {
+   "f": "study",
+   "c": "Study",
+   "w": 1600,
+   "h": 1477
+  },
+  {
+   "f": "cc-boutique",
+   "c": "Colorful Coats, boutique",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "f": "cc-retail",
+   "c": "Colorful Coats, retail wall",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "f": "light-boxes",
+   "c": "Freestanding light boxes",
+   "w": 900,
+   "h": 1600
+  }
+ ],
+ "PAIRS": [
+  {
+   "id": "mixed-veg-wall",
+   "name": "Mixed Veg wall",
+   "works": [
+    "Peas and Carrots I",
+    "Radicchio",
+    "Rainbow Carrot I",
+    "Wasabi",
+    "Cotton Candy II",
+    "Eggplant",
+    "Jelly Bean I",
+    "Macaron I",
+    "Mixed Berries II",
+    "Papaya"
+   ],
+   "note": "Ten works from the Mixed Veg sub-series hung as one wall. The set can be scaled down to four or six, or rearranged to fit the space."
+  },
+  {
+   "id": "pink-velvet-lily-grace",
+   "works": [
+    "Pink Velvet",
+    "Lily Grace"
+   ],
+   "note": "Two quiet studies of the same pale horse and pink lilies, one framed in black and one in the soft gray of the coat."
+  },
+  {
+   "id": "continuum-lemon-tart-5",
+   "works": [
+    "Continuum",
+    "Lemon Tart 5"
+   ],
+   "note": "The same braided, bowing neck seen twice: once in silver and black, once in yellow and violet."
+  },
+  {
+   "id": "the-bow",
+   "works": [
+    "Creme Puff I",
+    "Spot",
+    "Rebel Rabbit"
+   ],
+   "note": "Three horses each bowing to a raised foreleg, moving from cream to spotted to dark across two series."
+  }
+ ]
+}

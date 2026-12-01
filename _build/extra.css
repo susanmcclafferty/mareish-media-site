@@ -1,0 +1,41 @@
+
+/* ---- multi-page additions ---- */
+.skip{position:absolute;left:-999px;top:0;background:var(--bg);padding:10px 14px;z-index:60}
+.skip:focus{left:12px;top:12px}
+nav a[aria-current="page"]{border-bottom-color:var(--ink)}
+.crumbs{font-size:15px;color:var(--soft);margin-bottom:18px;display:flex;flex-wrap:wrap;gap:4px 8px}
+.crumbs a{color:var(--soft);text-decoration:none}
+.crumbs a:hover,.crumbs a:focus-visible{color:var(--ink);text-decoration:underline}
+.crumbs span[aria-hidden]{opacity:.6}
+.work h3 a,.subgrid h3 a{text-decoration:none}
+.work h3 a:hover,.subgrid h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.work figure a,.subgrid .pic a{display:block}
+.viewlink{display:inline-block;margin:0 0 14px;font-size:15px;color:var(--soft);text-underline-offset:3px}
+.wp{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.wp figure{margin:0;background:#000;display:flex;justify-content:center}
+.wp figure.light{background:#fff}
+.wp figure img{max-height:min(86svh,1200px);width:auto;max-width:100%}
+.wp .label{position:sticky;top:96px}
+.wp h1{font-size:clamp(38px,4.6vw,60px);margin-bottom:10px}
+.wp .label p{color:var(--soft);margin:0 0 16px;max-width:46ch}
+.wp .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.wp .unique{font-size:15px;color:var(--soft);margin-top:22px;padding-top:16px;border-top:1px solid var(--rule)}
+.related{margin-top:clamp(56px,8vw,110px);padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--rule)}
+.related h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:24px}
+.relgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
+.relgrid a{text-decoration:none}
+.relgrid .pic{aspect-ratio:4/5}
+.relgrid .pic img{object-fit:cover}
+.relgrid h3{font-size:18px;margin:10px 0 0}
+.hang a{display:contents}
+.pairing .plabel h2{font-size:26px;margin:4px 0 8px}
+.err404{min-height:50svh;display:grid;align-content:center}
+.err404 h1{font-size:clamp(40px,6vw,72px);margin-bottom:12px}
+@media(max-width:900px){.relgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.wp{grid-template-columns:minmax(0,1fr)}.wp .label{position:static}}
+.label h2{font-size:26px;margin-bottom:6px}
+.label h2 a{text-decoration:none}
+.label h2 a:hover{text-decoration:underline;text-underline-offset:4px}
+.crumbs a,.pager a{padding:0;border-bottom:0}
+.crumbs{align-items:baseline}
+.wp .acts{margin-bottom:22px}
