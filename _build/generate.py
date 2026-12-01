@@ -256,7 +256,7 @@ def hang(pre, p, link=True):
         cls = "lt" if x.get("light") else ""
         im = img(pre, x["img"], x["w"], x["h"], x["alt"], "200px", cls=cls, extra=style)
         return f'<a href="{href(pre, "works/" + x["slug"])}">{im}</a>' if link else im
-    if len(xs) > 4:
+    if len(xs) > 4 and not p.get("row"):
         cols = -(-len(xs) // 2)
         return (f'<div class="hang grid" style="--c:{cols};max-width:calc({cols} * clamp(90px,10vw,150px) + {cols-1} * 14px)">'
                 + "".join(one(x) for x in xs) + "</div>")

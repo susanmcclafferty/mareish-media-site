@@ -273,6 +273,54 @@
      "h": 1466,
      "light": 1,
      "alt": "Profile of a zebra's head and long striped neck reaching forward, against pure white"
+    },
+    {
+     "t": "Suspended Stripes IV",
+     "img": "images/suspended-stripes/suspended-stripes-iv.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra lands with forelegs splayed and tail lifted, against pure white"
+    },
+    {
+     "t": "Suspended Stripes 1 of 5",
+     "img": "images/suspended-stripes/suspended-stripes-1-of-5.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra lands from a leap, forelegs reaching forward and tail lifted, against pure white"
+    },
+    {
+     "t": "Suspended Stripes 2 of 5",
+     "img": "images/suspended-stripes/suspended-stripes-2-of-5.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra in the air, legs gathered beneath and tail streaming back, against pure white"
+    },
+    {
+     "t": "Suspended Stripes 3 of 5",
+     "img": "images/suspended-stripes/suspended-stripes-3-of-5.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra at the top of a leap, forelegs folded and tail curled high, against pure white"
+    },
+    {
+     "t": "Suspended Stripes 4 of 5",
+     "img": "images/suspended-stripes/suspended-stripes-4-of-5.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra kicking up mid-leap, hind leg raised and tail swept upward, against pure white"
+    },
+    {
+     "t": "Suspended Stripes 5 of 5",
+     "img": "images/suspended-stripes/suspended-stripes-5-of-5.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra coming down from a leap, one foreleg stretched toward the ground, against pure white"
     }
    ]
   }
@@ -444,6 +492,19 @@
     "Papaya"
    ],
    "note": "Ten works from the Mixed Veg sub-series hung as one wall. The set can be scaled down to four or six, or rearranged to fit the space."
+  },
+  {
+   "id": "suspended-stripes-sequence",
+   "name": "Suspended Stripes sequence",
+   "row": true,
+   "works": [
+    "Suspended Stripes 1 of 5",
+    "Suspended Stripes 2 of 5",
+    "Suspended Stripes 3 of 5",
+    "Suspended Stripes 4 of 5",
+    "Suspended Stripes 5 of 5"
+   ],
+   "note": "Five frames hung in order, so the movement travels across the wall from one panel to the next."
   },
   {
    "id": "pink-velvet-lily-grace",
