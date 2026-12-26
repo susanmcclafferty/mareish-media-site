@@ -235,3 +235,16 @@ nav a[aria-current="page"]{border-bottom-color:var(--ink)}
 .tile .pic.light img,.relgrid .pic.light img,.subgrid .pic.light img{outline:1px solid var(--rule);outline-offset:-1px}
 .tiles,.subgrid,.relgrid{align-items:end}
 .tile .pic img{max-height:min(70svh,760px);width:auto;max-width:100%}
+/* never distort an image: height follows width unless a rule sets both on purpose */
+img{height:auto}
+.wp figure img,.work figure img{width:auto;height:auto;max-width:100%}
+.slide img{object-fit:contain}
+@media(max-width:600px){.slide img{width:86vw;height:auto;max-width:none}.rail{align-items:end}}
+/* no colored panels behind works: the page itself is the wall */
+.work figure,.work figure.light,.wp figure,.wp figure.light{background:none}
+.work figure{justify-content:flex-start}
+.work:nth-child(even) figure{justify-content:flex-end}
+.work figure.light img,.wp figure.light img{outline:1px solid var(--rule);outline-offset:-1px}
+.roomfig img{background:none;width:auto;max-width:100%;margin-inline:auto;display:block}
+.pic{background:none}
+@media(max-width:700px){.work figure,.work:nth-child(even) figure{justify-content:flex-start}}
