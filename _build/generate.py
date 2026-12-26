@@ -25,6 +25,7 @@ FEATURED, MORE, ROOMS, PAIRS = d["C"], d["MORE"], d["ROOMS"], d["PAIRS"]
 SERIES = FEATURED + MORE
 EMAIL = "info@mareishmedia.com"
 IG = "https://www.instagram.com/mareishmedia/"
+FB = "https://www.facebook.com/mareishmedia"
 GALLERY = "https://equineinstincts.com/"
 
 esc = lambda s: html.escape(str(s), quote=True)
@@ -162,7 +163,7 @@ def footer(pre):
 <footer class="band">
   <div class="wrap">
     <div><b>Mareish Media</b><br>Fine art equine photographs by Susan McClafferty<br>Ocala, Florida</div>
-    <div>Email: <a href="mailto:{EMAIL}">{EMAIL}</a><br>Instagram: <a href="{IG}">@mareishmedia</a><br>Works available by private inquiry<br>&copy; 2026 Mareish Media LLC. All images are the property of the artist.</div>
+    <div>Email: <a href="mailto:{EMAIL}">{EMAIL}</a><br>Instagram: <a href="{IG}">@mareishmedia</a><br>Facebook: <a href="{FB}">@mareishmedia</a><br>Works available by private inquiry<br>&copy; 2026 Mareish Media LLC. All images are the property of the artist.</div>
   </div>
 </footer>
 
@@ -219,7 +220,7 @@ PERSON = {"@type": "Person", "@id": BASE + "/#susan", "name": "Susan McClafferty
           "jobTitle": "Fine art photographer", "url": BASE + "/about/",
           "image": BASE + "/images/about/susan-mcclafferty.jpg", "email": "mailto:" + EMAIL,
           "address": {"@type": "PostalAddress", "addressLocality": "Ocala", "addressRegion": "FL", "addressCountry": "US"},
-          "sameAs": [IG], "knowsAbout": ["Fine art photography", "Equine photography", "Contemporary art"],
+          "sameAs": [IG, FB], "knowsAbout": ["Fine art photography", "Equine photography", "Contemporary art"],
           "affiliation": {"@type": "ArtGallery", "name": "The Gallery Off 80th", "url": GALLERY}}
 
 def write(page, content):
@@ -233,7 +234,7 @@ def cover_tile(pre, s):
     if not w:
         w = next(x for x in WORKS if x["series"] is s)
     light = " light" if w.get("light") else ""
-    return f'<div class="pic{light}" style="aspect-ratio:4/5">{img(pre, w["img"], w["w"], w["h"], w["alt"], "(max-width:600px) 100vw, 50vw")}</div>'
+    return f'<div class="pic{light}">{img(pre, w["img"], w["w"], w["h"], w["alt"], "(max-width:600px) 100vw, 50vw")}</div>'
 
 def pair_name(p):
     return p.get("name") or " + ".join(p["works"])
@@ -511,7 +512,7 @@ def build_about():
       <div><h3>Press</h3><ul>{press_li}</ul></div>
     </div>
   </div>
-  <div class="abcontact"><p>For inquiries, press and exhibitions: <a href="mailto:{EMAIL}">{EMAIL}</a></p><p>Instagram: <a href="{IG}">@mareishmedia</a></p></div>
+  <div class="abcontact"><p>For inquiries, press and exhibitions: <a href="mailto:{EMAIL}">{EMAIL}</a></p><p>Instagram: <a href="{IG}">@mareishmedia</a></p><p>Facebook: <a href="{FB}">@mareishmedia</a></p></div>
 </div></section>
 """
     title = "About Susan McClafferty | Fine Art Equine Photographer, Ocala, Florida"

@@ -229,3 +229,9 @@ nav a[aria-current="page"]{border-bottom-color:var(--ink)}
 .crumbs a,.pager a{padding:0;border-bottom:0}
 .crumbs{align-items:baseline}
 .wp .acts{margin-bottom:22px}
+/* show every work at its own shape: no fixed boxes, no cropping */
+.pic img,.subgrid .pic img,.relgrid .pic img{height:auto;object-fit:initial}
+.tile .pic,.subgrid .pic,.relgrid .pic{aspect-ratio:auto;background:none}
+.tile .pic.light img,.relgrid .pic.light img,.subgrid .pic.light img{outline:1px solid var(--rule);outline-offset:-1px}
+.tiles,.subgrid,.relgrid{align-items:end}
+.tile .pic img{max-height:min(70svh,760px);width:auto;max-width:100%}
