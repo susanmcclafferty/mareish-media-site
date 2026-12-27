@@ -212,7 +212,7 @@ def footer(pre):
       <form id="newsForm" novalidate>
         <p class="nkick">The Mareish Media list</p>
         <h2 id="newsTitle">See new work first</h2>
-        <p class="sub">New works, exhibitions and behind-the-scenes notes from Susan's traveling studio, about once a week. Unsubscribe anytime.</p>
+        <p class="sub">A short weekly letter from Susan's traveling studio: new work before it appears on social media, the story behind each piece, exhibition news, and first word when a unique work is offered. Unsubscribe anytime.</p>
         <div class="field"><label for="n-name">First name</label><input id="n-name" name="fields[first_name]" autocomplete="given-name"></div>
         <div class="field"><label for="n-email">Email</label><input id="n-email" name="email_address" type="email" autocomplete="email" required></div>
         <p class="err" id="newsErr" aria-live="polite"></p>
@@ -520,8 +520,9 @@ def build_about():
   <div class="abhead">
     <figure class="abfig">{img(pre, 'images/about/susan-mcclafferty.jpg', 1600, 1355, 'Susan McClafferty standing between two of her framed works, with prints laid out on a table in front of her', '(max-width:860px) 100vw, 53vw', lazy=False)}<figcaption>Susan McClafferty with her work</figcaption></figure>
     <div>{crumbs(pre, [("Home", ""), ("About", None)])}<h1>Susan McClafferty</h1><p class="lede">Fine art equine photographer. Ocala, Florida.</p>
-      <p>Susan McClafferty makes photographs in which horses and their kin are at once the subject, the surface and the brushstroke. Working in series, she repeats a single approach across many animals until it becomes a body of work: saturated color in <a href="{href(pre, 'series/colorful-coats')}">Colorful Coats</a>, the view from above in <a href="{href(pre, 'series/lofty-looks')}">Lofty Looks</a>, coat markings as abstraction in <a href="{href(pre, 'series/painterly-patterns')}">Painterly Patterns</a>, the zebra in black and white in <a href="{href(pre, 'series/strikingly-striped')}">Strikingly Striped</a>.</p>
-      <p>She works with a traveling studio that she brings to her subjects, and is represented by The Gallery Off 80th at the World Equestrian Center in Ocala.</p>
+      <p>Susan McClafferty (American, based in Ocala, Florida) is a photographer whose work treats the equine as both subject and medium. She works in series, taking up a single formal concern (color, surface pattern, line, or the view from directly above) and pursuing it across many animals. Each series reads less as a record of individual animals than as a sustained study of form.</p>
+      <p>In <a href="{href(pre, 'series/colorful-coats')}"><i>Colorful Coats</i></a>, saturated color turns mane and coat into gestural fields that recall abstract painting. <a href="{href(pre, 'series/lofty-looks')}"><i>Lofty Looks</i></a>, photographed from overhead, reduces the animal to shape and contour. <a href="{href(pre, 'series/painterly-patterns')}"><i>Painterly Patterns</i></a> treats coat markings as abstraction, and <a href="{href(pre, 'series/strikingly-striped')}"><i>Strikingly Striped</i></a>, made in black and white under natural light, renders the zebra in motion as an almost calligraphic line.</p>
+      <p>McClafferty works with a traveling studio that she brings to her subjects. Her work was included in <a href="{YJ}"><i>Women Behind the Lens VI</i></a> at YJ Contemporary Fine Art (2026) and is represented by <a href="{GALLERY}">The Gallery Off 80th</a> at the World Equestrian Center.</p>
       <div class="acts"><button class="btn acc" type="button" data-inquire="">Contact Susan</button><a class="btn" href="{href(pre, '')}#series">View the series</a></div>
     </div>
   </div>
