@@ -94,3 +94,4 @@ nav{margin-left:auto}
  .nbody .sub{margin-bottom:14px}
 }
 @media(prefers-reduced-motion:reduce){.nveil,.nsheet{transition:none}}
+.nnames{display:grid;grid-template-columns:1fr 1fr;gap:12px}
