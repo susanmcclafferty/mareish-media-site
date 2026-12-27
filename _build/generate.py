@@ -212,7 +212,7 @@ def footer(pre):
       <form id="newsForm" novalidate>
         <p class="nkick">The Mareish Media list</p>
         <h2 id="newsTitle">See new work first</h2>
-        <p class="sub">A short monthly letter from Susan's traveling studio: new work before it appears on social media, the story behind each piece, exhibition news, and first word when a unique work is offered. Unsubscribe anytime.</p>
+        <p class="sub">A short monthly letter from Susan McClafferty: new work before it appears on social media, the story behind each piece, exhibition news, and first word when a unique work is offered. Unsubscribe anytime.</p>
         <div class="nnames"><div class="field"><label for="n-name">First name</label><input id="n-name" name="fields[first_name]" autocomplete="given-name"></div><div class="field"><label for="n-last">Last name</label><input id="n-last" name="fields[last_name]" autocomplete="family-name"></div></div>
         <div class="field"><label for="n-email">Email</label><input id="n-email" name="email_address" type="email" autocomplete="email" required></div>
         <p class="err" id="newsErr" aria-live="polite"></p>
@@ -329,7 +329,7 @@ def build_home():
     <h2>The equine as surface, canvas and mark</h2>
     <div>
       <p>Susan McClafferty makes fine art equine photographs in which horses and their kin are at once the subject, the surface and the brushstroke. Color, pattern and light are pushed until a familiar animal reads as a painting, an abstraction or a line of ink.</p>
-      <p>Based in Ocala, Florida, she works with a traveling studio that she brings to her subjects. Her series are built slowly and released as finished bodies of work, made for collectors who want equines taken seriously as a subject of contemporary art.</p>
+      <p>Based in Ocala, Florida, she builds her series slowly and releases them as finished bodies of work, made for collectors who want equines taken seriously as a subject of contemporary art.</p>
       <div class="acts"><a class="btn" href="#series">View the series</a><a class="btn" href="{href(pre, 'about')}">About the artist</a></div>
     </div>
   </div>
@@ -522,7 +522,7 @@ def build_about():
     <div>{crumbs(pre, [("Home", ""), ("About", None)])}<h1>Susan McClafferty</h1><p class="lede">Fine art equine photographer. Ocala, Florida.</p>
       <p>Susan McClafferty (American, based in Ocala, Florida) is a photographer whose work treats the equine as both subject and medium. She works in series, taking up a single formal concern (color, surface pattern, line, or the view from directly above) and pursuing it across many animals. Each series reads less as a record of individual animals than as a sustained study of form.</p>
       <p>In <a href="{href(pre, 'series/colorful-coats')}"><i>Colorful Coats</i></a>, saturated color turns mane and coat into gestural fields that recall abstract painting. <a href="{href(pre, 'series/lofty-looks')}"><i>Lofty Looks</i></a>, photographed from overhead, reduces the animal to shape and contour. <a href="{href(pre, 'series/painterly-patterns')}"><i>Painterly Patterns</i></a> treats coat markings as abstraction, and <a href="{href(pre, 'series/strikingly-striped')}"><i>Strikingly Striped</i></a>, made in black and white under natural light, renders the zebra in motion as an almost calligraphic line.</p>
-      <p>McClafferty works with a traveling studio that she brings to her subjects. Her work was included in <a href="{YJ}"><i>Women Behind the Lens VI</i></a> at YJ Contemporary Fine Art (2026) and is represented by <a href="{GALLERY}">The Gallery Off 80th</a> at the World Equestrian Center.</p>
+      <p>Her work was included in <a href="{YJ}"><i>Women Behind the Lens VI</i></a> at YJ Contemporary Fine Art (2026) and is represented by <a href="{GALLERY}">The Gallery Off 80th</a> at the World Equestrian Center.</p>
       <div class="acts"><button class="btn acc" type="button" data-inquire="">Contact Susan</button><a class="btn" href="{href(pre, '')}#series">View the series</a></div>
     </div>
   </div>
