@@ -173,7 +173,7 @@ def footer(pre):
 <footer class="band">
   <div class="wrap">
     <div><b>Mareish Media</b><br>Fine art equine photographs by Susan McClafferty<br>Ocala, Florida</div>
-    <div>Email: <a href="mailto:{EMAIL}">{EMAIL}</a><br>{social("social foot")}<br>Works available by private inquiry<br>&copy; 2026 Mareish Media LLC. All images are the property of the artist.</div>
+    <div>Email: <a href="mailto:{EMAIL}">{EMAIL}</a><br>{social("social foot")}<br><a href="#" data-news>Join the newsletter</a><br>Works available by private inquiry<br>&copy; 2026 Mareish Media LLC. All images are the property of the artist.</div>
   </div>
 </footer>
 
@@ -201,6 +201,25 @@ def footer(pre):
       <h2>Thank you</h2>
       <p class="sub" id="doneMsg"></p>
       <button class="btn" type="button" data-close>Close</button>
+    </div>
+  </div>
+</div>
+<div class="nveil" id="nveil" role="dialog" aria-modal="true" aria-labelledby="newsTitle" hidden>
+  <div class="nsheet" id="nsheet">
+    <button class="nx" type="button" data-nclose aria-label="Close">&times;</button>
+    <div class="npic"><img src="{pre}images/colorful-coats/lilac-fizz-1-800.jpg" alt="" width="600" height="800" loading="lazy"></div>
+    <div class="nbody">
+      <form id="newsForm" novalidate>
+        <p class="nkick">The Mareish Media list</p>
+        <h2 id="newsTitle">See new work first</h2>
+        <p class="sub">New works, exhibitions and behind-the-scenes notes from Susan's traveling studio, about once a week. Unsubscribe anytime.</p>
+        <div class="field"><label for="n-name">First name</label><input id="n-name" name="fields[first_name]" autocomplete="given-name"></div>
+        <div class="field"><label for="n-email">Email</label><input id="n-email" name="email_address" type="email" autocomplete="email" required></div>
+        <p class="err" id="newsErr" aria-live="polite"></p>
+        <button class="btn acc" type="submit">Join the list</button>
+        <button class="linkbtn" type="button" data-nclose>No thanks</button>
+      </form>
+      <div class="ndone" aria-live="polite"><h2>Thank you</h2><p class="sub" id="newsDone"></p><button class="btn" type="button" data-nclose>Close</button></div>
     </div>
   </div>
 </div>

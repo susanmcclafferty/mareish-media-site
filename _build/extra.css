@@ -66,3 +66,31 @@ nav{margin-left:auto}
 .social a::after{display:none}
 .social.foot{margin:6px 0 2px}
 @media(max-width:600px){.social.hdr{order:2;border-left:0;padding-left:0;margin-left:auto}.top nav{order:3;width:100%;margin-left:0}}
+/* newsletter sign-up */
+.nveil{position:fixed;inset:0;z-index:60;background:rgba(10,10,10,.5);display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;transition:opacity .25s}
+.nveil.on{opacity:1}
+.nveil[hidden]{display:none}
+.nsheet{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);width:min(820px,100%);max-height:calc(100svh - 32px);overflow:auto;background:var(--bg);color:var(--ink);border:1px solid var(--rule);transform:translateY(12px);transition:transform .25s}
+.nveil.on .nsheet{transform:none}
+.npic{background:#000;display:flex;align-items:center;justify-content:center}
+.npic img{width:100%;height:auto;max-height:100%;object-fit:contain}
+.nbody{padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.nbody h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:8px}
+.nbody .sub{color:var(--soft);font-size:15px;margin:0 0 18px}
+.nkick{margin:0 0 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.nbody .field{margin-bottom:12px}
+.nbody .btn{width:100%;justify-content:center;margin-top:4px}
+.nbody .linkbtn{display:block;margin:12px auto 0}
+.nx{position:absolute;top:6px;right:8px;z-index:1;width:40px;height:40px;border:0;background:transparent;color:var(--ink);font:300 28px/1 Jost,sans-serif;cursor:pointer;opacity:.7}
+.nx:hover,.nx:focus-visible{opacity:1}
+.ndone{display:none}
+.nsheet.sent form{display:none}
+.nsheet.sent .ndone{display:block}
+@media(max-width:699px){
+ .nveil{align-items:flex-end;padding:0;background:rgba(10,10,10,.25)}
+ .nsheet{grid-template-columns:1fr;width:100%;max-height:78svh;border-width:1px 0 0;transform:translateY(100%)}
+ .npic{display:none}
+ .nbody{padding:22px 20px 20px}
+ .nbody .sub{margin-bottom:14px}
+}
+@media(prefers-reduced-motion:reduce){.nveil,.nsheet{transition:none}}
