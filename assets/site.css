@@ -248,3 +248,11 @@ img{height:auto}
 .roomfig img{background:none;width:auto;max-width:100%;margin-inline:auto;display:block}
 .pic{background:none}
 @media(max-width:700px){.work figure,.work:nth-child(even) figure{justify-content:flex-start}}
+.social{display:inline-flex;align-items:center;gap:14px}
+nav{margin-left:auto}
+.social.hdr{padding-left:22px;border-left:1px solid var(--rule);align-self:stretch}
+.social a{display:inline-flex;color:inherit;opacity:.75;transition:opacity .2s;padding:4px;margin:-4px}
+.social a:hover,.social a:focus-visible{opacity:1}
+.social a::after{display:none}
+.social.foot{margin:6px 0 2px}
+@media(max-width:600px){.social.hdr{order:2;border-left:0;padding-left:0;margin-left:auto}.top nav{order:3;width:100%;margin-left:0}}
