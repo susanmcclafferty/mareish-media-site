@@ -241,86 +241,110 @@
    ]
   },
   {
-   "id": "suspended-stripes",
-   "name": "Suspended Stripes",
+   "id": "strikingly-striped",
+   "name": "Strikingly Striped",
    "room": "ss-triptych",
    "p": "p-stripes",
-   "line": "Zebras against pure white, made to hang in sequence.",
-   "intro": "Suspended Stripes sets the zebra against pure white, in motion and in stillness, where stripe and gesture become a single graphic line. Movement, pattern and form. The works are made to hang together as coordinated multi-panel installations, so the motion reads across the wall like a sequence.",
+   "line": "Zebras in black and white, shot in natural light.",
+   "intro": "Strikingly Striped is a black and white series of zebras photographed in natural light, where stripe and gesture become a single graphic line. Movement, pattern and form. The works are made to hang together as coordinated multi-panel installations, so the motion reads across the wall like a sequence.",
    "install": 1,
-   "cover": "suspended-stripes-ii",
+   "cover": "leaping",
    "works": [
     {
-     "t": "Suspended Stripes I",
-     "img": "images/suspended-stripes/suspended-stripes-i.jpg",
-     "w": 2200,
-     "h": 2200,
-     "light": 1,
-     "alt": "A zebra curls head and neck down toward a raised, folded foreleg, black and white stripes against pure white"
-    },
-    {
-     "t": "Suspended Stripes II",
-     "img": "images/suspended-stripes/suspended-stripes-ii.jpg",
+     "t": "Abandon",
+     "img": "images/strikingly-striped/abandon.jpg",
      "w": 2200,
      "h": 1760,
      "light": 1,
-     "alt": "A young zebra in mid-leap, forelegs stretched forward and hind legs tucked, against pure white"
+     "alt": "A young zebra bucks in mid-air, head low, hind legs tucked and tail curled high"
     },
     {
-     "t": "Suspended Stripes III",
-     "img": "images/suspended-stripes/suspended-stripes-iii.jpg",
+     "t": "Delight",
+     "img": "images/strikingly-striped/delight.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra springs upward with a hind leg folded beneath and tail flicked up"
+    },
+    {
+     "t": "Elation",
+     "img": "images/strikingly-striped/elation.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra leaps forward with forelegs reaching and hind legs stretched back, tail streaming"
+    },
+    {
+     "t": "Landing",
+     "img": "images/strikingly-striped/landing.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra comes down from a leap, legs reaching toward the ground and tail swept up"
+    },
+    {
+     "t": "Leaping",
+     "img": "images/strikingly-striped/leaping.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra lands with forelegs splayed and tail lifted"
+    },
+    {
+     "t": "Lift Off",
+     "img": "images/strikingly-striped/lift-off.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra bounds forward with legs gathered and crossing beneath, tail raised"
+    },
+    {
+     "t": "Mischief",
+     "img": "images/strikingly-striped/mischief.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra tucks head and forelegs down, rump high and tail swinging"
+    },
+    {
+     "t": "Stalling",
+     "img": "images/strikingly-striped/stalling.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra coming down from a leap, one foreleg stretched toward the ground"
+    },
+    {
+     "t": "Touchdown",
+     "img": "images/strikingly-striped/touchdown.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra in mid-air, forelegs crossed and a hind leg tucked under, tail up"
+    },
+    {
+     "t": "Twister",
+     "img": "images/strikingly-striped/twister.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra twists in the air, legs stretched down and tail curling high"
+    },
+    {
+     "t": "Whimsy",
+     "img": "images/strikingly-striped/whimsy.jpg",
+     "w": 2200,
+     "h": 1760,
+     "light": 1,
+     "alt": "A young zebra floats in mid-air with legs folded beneath and tail streaming out behind"
+    },
+    {
+     "t": "X Marks the Stripe",
+     "img": "images/strikingly-striped/x-marks-the-stripe.jpg",
      "w": 2200,
      "h": 1466,
      "light": 1,
-     "alt": "Profile of a zebra's head and long striped neck reaching forward, against pure white"
-    },
-    {
-     "t": "Suspended Stripes IV",
-     "img": "images/suspended-stripes/suspended-stripes-iv.jpg",
-     "w": 2200,
-     "h": 1760,
-     "light": 1,
-     "alt": "A young zebra lands with forelegs splayed and tail lifted, against pure white"
-    },
-    {
-     "t": "Suspended Stripes 1 of 5",
-     "img": "images/suspended-stripes/suspended-stripes-1-of-5.jpg",
-     "w": 2200,
-     "h": 1760,
-     "light": 1,
-     "alt": "A young zebra lands from a leap, forelegs reaching forward and tail lifted, against pure white"
-    },
-    {
-     "t": "Suspended Stripes 2 of 5",
-     "img": "images/suspended-stripes/suspended-stripes-2-of-5.jpg",
-     "w": 2200,
-     "h": 1760,
-     "light": 1,
-     "alt": "A young zebra in the air, legs gathered beneath and tail streaming back, against pure white"
-    },
-    {
-     "t": "Suspended Stripes 3 of 5",
-     "img": "images/suspended-stripes/suspended-stripes-3-of-5.jpg",
-     "w": 2200,
-     "h": 1760,
-     "light": 1,
-     "alt": "A young zebra at the top of a leap, forelegs folded and tail curled high, against pure white"
-    },
-    {
-     "t": "Suspended Stripes 4 of 5",
-     "img": "images/suspended-stripes/suspended-stripes-4-of-5.jpg",
-     "w": 2200,
-     "h": 1760,
-     "light": 1,
-     "alt": "A young zebra kicking up mid-leap, hind leg raised and tail swept upward, against pure white"
-    },
-    {
-     "t": "Suspended Stripes 5 of 5",
-     "img": "images/suspended-stripes/suspended-stripes-5-of-5.jpg",
-     "w": 2200,
-     "h": 1760,
-     "light": 1,
-     "alt": "A young zebra coming down from a leap, one foreleg stretched toward the ground, against pure white"
+     "alt": "Profile of a zebra's head and long striped neck reaching forward"
     }
    ]
   }
@@ -422,7 +446,7 @@
   },
   {
    "f": "ss-triptych",
-   "c": "Suspended Stripes, vertical triptych",
+   "c": "Strikingly Striped, vertical triptych",
    "w": 750,
    "h": 825
   },
@@ -494,15 +518,15 @@
    "note": "Ten works from the Mixed Veg sub-series hung as one wall. The set can be scaled down to four or six, or rearranged to fit the space."
   },
   {
-   "id": "suspended-stripes-sequence",
-   "name": "Suspended Stripes sequence",
+   "id": "strikingly-striped-sequence",
+   "name": "Strikingly Striped sequence",
    "row": true,
    "works": [
-    "Suspended Stripes 1 of 5",
-    "Suspended Stripes 2 of 5",
-    "Suspended Stripes 3 of 5",
-    "Suspended Stripes 4 of 5",
-    "Suspended Stripes 5 of 5"
+    "Lift Off",
+    "Whimsy",
+    "Abandon",
+    "Landing",
+    "Leaping"
    ],
    "note": "Five frames hung in order, so the movement travels across the wall from one panel to the next."
   },
